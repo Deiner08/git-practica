@@ -1,2 +1,2 @@
-Mi primer repo con git
+Proyecto feature
 aprendiendo git paso a paso
